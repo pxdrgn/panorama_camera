@@ -1,0 +1,32 @@
+name: panorama_camera
+description: Capture wide panorama photos with your own camera UI or a ready-made screen. Real-time image stitching on Android and iOS.
+version: 0.1.0
+topics:
+  - panorama
+  - camera
+  - photo
+  - image-stitching
+
+environment:
+  sdk: ^3.8.0
+  flutter: '>=3.32.8'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.16.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  pigeon: ^27.3.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.panorama_camera
+        pluginClass: PanoramaCameraPlugin
+      ios:
+        pluginClass: PanoramaCameraPlugin
